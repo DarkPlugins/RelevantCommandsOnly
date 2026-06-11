@@ -1,0 +1,60 @@
+player_mode:
+  # Everything under 'player_mode' is uncolored #
+  default: "default"
+  everything: "everything"
+  blacklist: "blacklist"
+  whitelist: "whitelist"
+
+  other:
+    mode: "mode"
+    info: "info"
+
+command:
+  mode:
+    set: "&fFilter set to {mode}."
+    invalid: "&fThis mode does not exist."
+    error: "&fError while setting filter."
+
+  add:
+    success: "&fCommand {cmd} added. Mode: {mode}"
+    error: "&fCould not add command {cmd}."
+    not_allowed: "&fThis mode does not allow commands. Current: {mode}"
+
+  remove:
+    success: "&fCommand {cmd} removed. Mode: {mode}"
+    error: "&fCould not remove command {cmd}."
+    not_allowed: "&fThis mode does not allow commands. Current: {mode}"
+
+  list:
+    header: "&fYour commands ({mode}):"
+    entry: "&f - {cmd}"
+    not_supported: "&fThis mode does not support a command list. Current: {mode}"
+
+info:
+  separator: "&8--------------------"
+  current_mode: "&fYour current mode: &e{mode}"
+  mode:
+    title: "&fMode meanings:"
+    default: "&7- &e[{MODE_DEFAULT}] &fRemoves commands you don't have permission for."
+    everything: "&7- &e[{MODE_EVERYTHING}] &fRemoves all commands."
+    blacklist: "&7- &e[{MODE_BLACKLIST}] &fRemoves listed commands."
+    whitelist: "&7- &e[{MODE_WHITELIST}] &fShows only allowed commands."
+  commands:
+    title: "&fCommands:"
+    line: "&7- &e/commandfilter mode [<Mode>]"
+    line2: "&7- &e/commandfilter add [<Command>]"
+    line3: "&7- &e/commandfilter remove [<Command>]"
+
+system:
+  info:
+    version: "&fVersion: &2v{version}"
+    updates: "&fUpdates: {updates}"
+    download: "&fDownload: &e{download}&f."
+  version:
+    newest: "&fSystem up to date."
+    outdated: "&fNew version available: &a{version}"
+    check_disabled: "&fVersion check disabled."
+    old_warning: "&fYou are running an outdated version."
+    join_message: "&fA newer version of the plugin is available: &ev{version}&f."
+  error:
+    loading: "&fError while loading plugin."
