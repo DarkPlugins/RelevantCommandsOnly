@@ -1,0 +1,60 @@
+player_mode:
+  # Alles unter 'player_mode' ist ungefärbt #
+  default: "standard"
+  everything: "alles"
+  blacklist: "blacklist"
+  whitelist: "whitelist"
+
+  other:
+    mode: "modus"
+    info: "info"
+
+command:
+  mode:
+    set: "&fFilter wurde auf {mode} gesetzt."
+    invalid: "&fDieser Modus existiert nicht."
+    error: "&fFehler beim Setzen des Filters."
+
+  add:
+    success: "&fDer Befehl {cmd} wurde aufgenommen. Modus: {mode}"
+    error: "&fDer Befehl {cmd} konnte nicht aufgenommen werden."
+    not_allowed: "&fDieser Modus erlaubt keine Befehle. Aktuell: {mode}"
+
+  remove:
+    success: "&fDer Befehl {cmd} wurde entfernt. Modus: {mode}"
+    error: "&fDer Befehl {cmd} konnte nicht entfernt werden."
+    not_allowed: "&fDieser Modus erlaubt keine Befehle. Aktuell: {mode}"
+
+  list:
+    header: "&fDeine Befehle ({mode}):"
+    entry: "&f - {cmd}"
+    not_supported: "&fDieser Modus unterstützt keine Befehlsliste. Aktuell: {mode}"
+
+info:
+  separator: "&8--------------------"
+  current_mode: "&fDein aktueller Modus: &e{mode}"
+  mode:
+    title: "&fBedeutungen der einzelnen Filter:"
+    default: "&7- &e[{MODE_DEFAULT}] &fEntfernt alle Vorschläge ohne Berechtigung."
+    everything: "&7- &e[{MODE_EVERYTHING}] &fEntfernt alle Vorschläge."
+    blacklist: "&7- &e[{MODE_BLACKLIST}] &fEntfernt hinzugefügte Befehle."
+    whitelist: "&7- &e[{MODE_WHITELIST}] &fZeigt nur hinzugefügte Befehle."
+  commands:
+    title: "&fBefehle:"
+    line: "&7- &e/commandfilter mode [<Mode>]"
+    line2: "&7- &e/commandfilter add [<Command>]"
+    line3: "&7- &e/commandfilter remove [<Command>]"
+
+system:
+  info:
+    version: "&fVersion: &2v{version}"
+    updates: "&fUpdates: {updates}"
+    download: "&fDownload: &e{download}&f."
+  version:
+    newest: "&fSystem ist aktuell."
+    outdated: "&fNeue Version verfügbar: &a{version}"
+    check_disabled: "&fVersionsprüfung deaktiviert."
+    old_warning: "&fDu nutzt eine veraltete Version."
+    join_message: "&fEine Neue Version des Plugins ist verfügbar: &ev{version}&f."
+  error:
+    loading: "&fFehler beim Laden des Plugins."

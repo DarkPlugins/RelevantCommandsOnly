@@ -1,0 +1,12 @@
+name: RelevantCommandsOnly
+version: '1.0'
+main: de.darkplugins.relevantCommandsOnly.RelevantCommandsOnly
+api-version: '1.21'
+authors: [ DarkPlugins ]
+description: Plugin to display user-specific ads on your server
+commands:
+  relevantcommandsonly:
+    aliases:
+      - rco
+      - commandfilter
+    permission: test

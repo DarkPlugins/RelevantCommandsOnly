@@ -1,0 +1,24 @@
+##############################################################################################
+#                                Thanks for using this Plugin                                #
+#              You can use hex-colors and gradients in your messages / settings              #
+#          If you need any help, take a look at the wiki: https://rco.darkplugins.de         #
+##############################################################################################
+
+# This is the prefix added before every message #
+Prefix: '<gradient:#FF0000:#EDDD53>RCO &8| '
+# bStats #
+Metrics: 'true'
+# Current plugin language. (You can edit it in the ./lang/ folder) #
+Language: 'en'
+# This is the color used for special highlights #
+FilterNullPermissions: 'true'
+# Time that an advertisement remains active and no other advertisements can appear (In minutes) #
+EnablePersonalSettings: 'true'
+# Decide whether the cooldown should be global or player-specific #
+# Use: Global | Player #
+PersonalSettingsPermission: 'system.cf.settings'
+# Enables/disables the creation of backups before repairing files if errors/missing values are found #
+# Use: true = yes | false = no #
+Backups: 'true'
+# Enables/disables the functionality to look for updates #
+CheckForUpdates: 'true'
